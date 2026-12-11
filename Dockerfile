@@ -1,4 +1,4 @@
-FROM alpine:3.24 AS tests
+FROM alpine:3.25 AS tests
 
 COPY requirements.txt /
 
